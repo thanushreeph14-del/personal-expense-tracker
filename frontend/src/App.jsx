@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import axios from 'axios';
 
-const API_URL = 'http://localhost:5000/api/expenses';
+const API_URL = 'https://expense-tracker-backend-n80r.onrender.com/api/expenses';
 const CATEGORIES = ['Food', 'Bills', 'Entertainment', 'Other'];
 const emptyForm = { title: '', amount: '', category: 'Food', date: new Date().toISOString().slice(0, 10) };
 
